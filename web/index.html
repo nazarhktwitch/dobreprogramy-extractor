@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Extractor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>dobreprogramy.pl Extractor</h1>
+
+  <div class="card">
+    <label>File</label>
+    <div class="row">
+      <input id="filePath" placeholder="Select exe file" />
+      <button onclick="selectFile()">Browse</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <label>Version</label>
+    <div class="row">
+      <input id="version" placeholder="Auto-detect" />
+      <label class="check">
+        <input type="checkbox" id="autoDetect" checked />
+        Auto
+      </label>
+    </div>
+  </div>
+
+  <button class="primary" id="extractBtn" onclick="extract()" disabled>Extract URL</button>
+
+  <textarea id="log" readonly></textarea>
+
+  <div class="card">
+    <label>Download</label>
+    <div class="row">
+      <input id="savePath" placeholder="output.exe" />
+      <button onclick="browseSave()">Browse</button>
+      <button onclick="downloadFile()">Download</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
