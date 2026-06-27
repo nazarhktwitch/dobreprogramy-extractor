@@ -5,6 +5,8 @@
 
 Extract the real download URL from **dobreprogramy.pl** installer executables without executing them. Works by analyzing the embedded static configuration and fetching the dynamic configuration from the CDN
 
+> **Note:** Works only for dobreprogramy's *download assistant*, like `ferro-backup-system-6628579367532161-AsystentPobierania_v1.6757.5.00.98.exe`
+
 ## Installation
 
 ```bash
