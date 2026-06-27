@@ -7,6 +7,8 @@ Extract the real download URL from **dobreprogramy.pl** installer executables wi
 
 > **Note:** Works only for dobreprogramy's *download assistant*, like `ferro-backup-system-6628579367532161-AsystentPobierania_v1.6757.5.00.98.exe`
 
+> **Disclaimer:** This tool is intended for educational and research purposes only. It does not bypass any security measures. It simply extracts the URL that the official installer itself fetches. The final downloaded file may still contain ads; this tool helps users avoid running the initial bundler to see the real source. Use at your own risk
+
 ## Installation
 
 ```bash
